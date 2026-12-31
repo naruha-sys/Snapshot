@@ -12,7 +12,7 @@ public class SnapShopConfiguration {
      * @param theShop A pointer to the application
      */
     public static void configure(SnapShop theShop) {
-        theShop.setDefaultFilename("billg.jpg");
+        theShop.setDefaultFilename("JapaneseGarden.jpg");
         theShop.addFilter(new FlipHorizontalFilter(), "Flip Horizontal");
         theShop.addFilter(new FlipVerticalFilter(), "Flip Vertical");
         theShop.addFilter(new NegativeFilter(), "Negative");
